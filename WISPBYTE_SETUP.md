@@ -19,6 +19,13 @@ python bot.py
 
 Если Wispbyte просит Startup Command, укажи `python bot.py`.
 
+## Подключение frontend после запуска Wispbyte
+
+1. Скопируй публичный HTTPS-домен сервера Wispbyte.
+2. Открой `config.js` и замени пустое значение `window.MORGENSTARS_API_BASE = "";` на домен, например `https://your-server.wispbyte.app` (без завершающего слеша).
+3. Сохрани файл. Открой Mini App из Telegram, а не обычной вкладкой браузера.
+4. После подключения метка «ДЕМО» сменится на «СЕРВЕР», а баланс будет загружаться из SQLite.
+
 ## Проверка
 
 Открой в браузере адрес сервера с путём `/health`. Должен вернуться JSON:
