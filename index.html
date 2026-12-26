@@ -1,1 +1,113 @@
-<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10172b"><title>MorganStars</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body><div class="glow g1"></div><div class="glow g2"></div><main class="app"><header><a class="brand"><b class="logo">✦</b><span><strong>Morgan<span>Stars</span></strong><small>YOUR DAILY REWARD SPACE</small></span></a><div class="user"><i>M</i> Гость</div></header><section class="hero"><div><label>✧ ТВОЯ ЗОНА НАГРАД</label><h1>Каждый день —<br><em>новая возможность.</em></h1><p>Выполняй задания, собирай бонусы и открывай подарки.</p><div class="balance"><span>✦</span><div><small>ТВОЙ БАЛАНС</small><b id="balance">0 <small>MS</small></b></div><aside>Morgan points</aside></div></div><div class="crystal"><div>M</div><i>✧</i></div></section><nav><button class="tab active" data-tab="tasks">▤　Задания <sup>3</sup></button><button class="tab" data-tab="daily">✧　Бонус дня</button><button class="tab" data-tab="tree">♧　Ёлка</button></nav><section id="tasks" class="panel active"><div class="heading"><div><label>ВЫБИРАЙ И ВЫПОЛНЯЙ</label><h2>Доступные задания</h2><p>Небольшие действия — приятное пополнение баланса.</p></div><small class="status">● ДЕМО-РЕЖИМ</small></div><div class="tasks"><article><i class="symbol purple">▤</i><div class="taskinfo"><small>ПОДПИСКА</small><b>Подпишись на канал</b><p>Пример задания для будущей интеграции.</p></div><strong>+20 <small>MS</small><button data-task="channel">Открыть</button></strong></article><article><i class="symbol blue">↗</i><div class="taskinfo"><small>АКТИВНОСТЬ</small><b>Посети партнёрский проект</b><p>Демо-карточка рекламного предложения.</p></div><strong>+15 <small>MS</small><button data-task="visit">Открыть</button></strong></article><article><i class="symbol gold">✧</i><div class="taskinfo"><small>ЕЖЕДНЕВНОЕ</small><b>Загляни в MorganStars</b><p>Отмечайся каждый день и следи за новинками.</p></div><strong>+5 <small>MS</small><button data-task="checkin">Забрать</button></strong></article></div><div class="note">ⓘ　Сейчас показаны демонстрационные задания. Реальные предложения появятся после подключения API и бота.</div></section><section id="daily" class="panel"><div class="heading"><div><label>ОДИН РАЗ В 24 ЧАСА</label><h2>Бонус дня</h2><p>Красивая анимация и гарантированный ежедневный бонус.</p></div><small class="status" id="dailyStatus">● ДОСТУПНО</small></div><div class="feature"><div class="wheel" id="wheel"><b>M</b><span>+10 MS</span></div><div><label>ЕЖЕДНЕВНЫЙ ПОДАРОК</label><h3>Твой бонус уже ждёт</h3><p>Одна попытка в день. Награда фиксированная — без случайных денежных призов.</p><button class="primary" id="dailyButton">Забрать +10 MS　→</button><small id="dailyTimer">Бонус доступен прямо сейчас.</small></div></div></section><section id="tree" class="panel"><div class="heading"><div><label>ЗИМНЯЯ КОЛЛЕКЦИЯ</label><h2>Подарок под ёлкой</h2><p>Возвращайся каждый день за новым сюрпризом.</p></div><small class="status" id="treeStatus">● ДОСТУПНО</small></div><div class="feature treefeature"><div class="tree"><div class="star">✦</div><div class="branch b1"></div><div class="branch b2"></div><div class="branch b3"></div><div class="trunk"></div><div class="gift" id="gift"><i></i></div></div><div><label>ТВОЙ СЕГОДНЯШНИЙ СЮРПРИЗ</label><h3 id="treeTitle">Что спрятано внутри?</h3><p id="treeDesc">Открой подарок. Тебя ждёт гарантированный праздничный бонус.</p><button class="primary" id="treeButton">Открыть подарок　→</button><small id="treeTimer">Один подарок каждые 24 часа.</small></div></div></section><footer>© 2026 MORGANSTARS <span>ПРОТОТИП MINI APP</span></footer></main><div class="toast" id="toast"></div><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>MorganStars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="MorganStars">
+        <span class="brand-mark"><img src="assets/target.svg" alt=""></span>
+        <span class="brand-name">morgan<span>stars</span><small>REWARDS CLUB</small></span>
+      </a>
+      <div class="profile"><span class="avatar">M</span><span>Гость</span><span class="profile-dot"></span></div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> ТВОЁ ПРОСТРАНСТВО НАГРАД</span>
+        <h1>Маленькие шаги.<br><span>Приятные награды.</span></h1>
+        <p>Выполняй задания, пробуй свои силы и собирай Morgan Points.</p>
+        <div class="balance-card">
+          <span class="balance-icon"><img src="assets/gift.svg" alt=""></span>
+          <span class="balance-meta"><small>ТВОЙ БАЛАНС</small><strong id="balance">0 <i>MS</i></strong></span>
+          <span class="balance-caption">Morgan Points</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <img src="assets/gift.svg" alt="">
+        <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✧</span>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Разделы">
+      <button class="tab active" data-tab="tasks"><img src="assets/task.svg" alt="">Задания <span class="tab-count">3</span></button>
+      <button class="tab" data-tab="roulette"><img src="assets/target.svg" alt="">Рулетка</button>
+      <button class="tab" data-tab="tree"><img src="assets/tree.svg" alt="">Ёлка</button>
+    </nav>
+
+    <section id="tasks" class="panel active">
+      <div class="section-head">
+        <div><span class="eyebrow">ВЫБИРАЙ И ВЫПОЛНЯЙ</span><h2>Доступные задания</h2><p>Знакомься с проектами и получай очки за активность.</p></div>
+        <span class="demo-label"><i></i> ДЕМО-РЕЖИМ</span>
+      </div>
+      <div class="task-list">
+        <article class="task-card">
+          <span class="task-art lavender"><img src="assets/task.svg" alt=""></span>
+          <div class="task-copy"><small>ПОДПИСКА</small><strong>Подпишись на канал</strong><p>Пример задания для будущей интеграции.</p></div>
+          <div class="task-action"><strong>+20 <small>MS</small></strong><button data-task="channel">Открыть</button></div>
+        </article>
+        <article class="task-card">
+          <span class="task-art mint"><img src="assets/link.svg" alt=""></span>
+          <div class="task-copy"><small>АКТИВНОСТЬ</small><strong>Посети партнёрский проект</strong><p>Демо-карточка рекламного предложения.</p></div>
+          <div class="task-action"><strong>+15 <small>MS</small></strong><button data-task="visit">Открыть</button></div>
+        </article>
+        <article class="task-card">
+          <span class="task-art peach"><img src="assets/calendar.svg" alt=""></span>
+          <div class="task-copy"><small>ЕЖЕДНЕВНОЕ</small><strong>Загляни в MorganStars</strong><p>Отмечайся и следи за новостями проекта.</p></div>
+          <div class="task-action"><strong>+5 <small>MS</small></strong><button data-task="checkin">Забрать</button></div>
+        </article>
+      </div>
+      <div class="info-note">Сейчас показаны демонстрационные задания. Реальные предложения появятся после подключения API и бота.</div>
+    </section>
+
+    <section id="roulette" class="panel">
+      <div class="section-head">
+        <div><span class="eyebrow">ОДНА ПОПЫТКА КАЖДЫЕ 24 ЧАСА</span><h2>Проверь точность</h2><p>Останови колесо на секторе с наградой. Здесь важен момент нажатия.</p></div>
+        <span class="demo-label" id="rouletteStatus"><i></i> ДОСТУПНО</span>
+      </div>
+      <div class="roulette-card">
+        <div class="wheel-wrap">
+          <div class="wheel-pointer"></div>
+          <div class="roulette-wheel" id="rouletteWheel">
+            <span class="wheel-value v1">+5</span><span class="wheel-value v2">+10</span><span class="wheel-value v3">+15</span><span class="wheel-value v4">+20</span><span class="wheel-value v5">+25</span>
+            <div class="wheel-center"><span>MS</span></div>
+          </div>
+        </div>
+        <div class="roulette-copy">
+          <span class="eyebrow">ТВОЙ ЕЖЕДНЕВНЫЙ РАУНД</span>
+          <h3 id="rouletteTitle">Поймай свой сектор</h3>
+          <p id="rouletteDescription">Нажми «Начать», дождись подходящего момента и останови колесо. Чем точнее остановка, тем больше очков.</p>
+          <button class="primary-button" id="rouletteButton">Начать раунд <span>→</span></button>
+          <small class="cooldown" id="rouletteTimer">Попытка доступна прямо сейчас.</small>
+          <div class="result-pill" id="rouletteResult" hidden></div>
+        </div>
+      </div>
+      <p class="fair-note">Без ставок и случайных призов: колесо движется с постоянной скоростью, а результат зависит от момента остановки.</p>
+    </section>
+
+    <section id="tree" class="panel">
+      <div class="section-head">
+        <div><span class="eyebrow">ЗИМНЯЯ КОЛЛЕКЦИЯ</span><h2>Подарок под ёлкой</h2><p>Возвращайся каждый день за праздничным сюрпризом.</p></div>
+        <span class="demo-label" id="treeStatus"><i></i> ДОСТУПНО</span>
+      </div>
+      <div class="tree-card">
+        <div class="tree-art"><img src="assets/tree.svg" alt="Иллюстрация ёлки"><img class="tree-gift" src="assets/gift.svg" alt=""></div>
+        <div class="tree-copy"><span class="eyebrow">ТВОЙ СЕГОДНЯШНИЙ СЮРПРИЗ</span><h3 id="treeTitle">Что спрятано внутри?</h3><p id="treeDesc">Открой подарок и получи фиксированный праздничный бонус.</p><button class="primary-button" id="treeButton">Открыть подарок <span>→</span></button><small class="cooldown" id="treeTimer">Один подарок каждые 24 часа.</small></div>
+      </div>
+    </section>
+
+    <footer><span>© 2026 MORGANSTARS</span><span>ПРОТОТИП MINI APP</span><a href="https://github.com/jdecked/twemoji" target="_blank" rel="noreferrer">Иллюстрации: Twemoji · CC BY 4.0</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
