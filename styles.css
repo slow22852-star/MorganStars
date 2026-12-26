@@ -65,3 +65,28 @@
  .tree-scene>img:first-of-type{width:175px;height:215px}
  .tree-present{width:60px!important;height:60px!important;right:22px;bottom:16px}
 }
+
+/* Premium sprite presentation v7 */
+.welcome-art{flex:0 0 170px;height:176px;overflow:visible}
+.welcome-art .hero-tree{position:absolute;width:128px;height:174px;right:13px;bottom:-2px;object-fit:contain;z-index:1;filter:drop-shadow(0 15px 15px #050313aa)}
+.welcome-art .hero-gift{position:absolute;width:92px;height:92px;left:-5px;bottom:2px;object-fit:contain;z-index:2;filter:drop-shadow(0 9px 10px #050313aa)}
+.tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:7px}
+.tab{flex-direction:row;min-height:64px;gap:8px;font-size:11px}
+.tab img{width:26px;height:26px;object-fit:contain;filter:brightness(0) saturate(100%) invert(83%) sepia(22%) saturate(1221%) hue-rotate(210deg)}
+.tab small{position:static;margin:0}
+.task-icon{width:48px;height:48px;border-radius:14px;box-shadow:inset 0 1px #ffffff18,0 6px 15px #08061733}
+.task-icon img{width:27px;height:27px;filter:brightness(0) invert(1);opacity:.96}
+.tree-scene{height:290px;width:280px;background:radial-gradient(ellipse at 50% 70%,#355b75 0,#243b5a 48%,#17233e 100%);border:1px solid #a9d8ff30;box-shadow:inset 0 0 45px #09172c88,0 12px 30px #08061755}
+.tree-scene>img:first-of-type{position:relative;z-index:1;width:180px;height:252px;object-fit:contain;filter:drop-shadow(0 15px 15px #0008)}
+.tree-present{position:absolute!important;z-index:2!important;width:108px!important;height:108px!important;right:4px!important;bottom:6px!important;object-fit:contain;transform:none!important;filter:drop-shadow(0 9px 10px #0009)!important}
+@media(max-width:600px){
+ .welcome-art{flex:0 0 112px;height:140px;margin-right:-5px}
+ .welcome-art .hero-tree{width:104px;height:142px;right:0;bottom:-1px}
+ .welcome-art .hero-gift{width:76px;height:76px;left:-12px;bottom:2px}
+ .tabs{gap:4px;padding:5px}
+ .tab{min-height:62px;gap:5px;font-size:10px}
+ .tab img{width:23px;height:23px}
+ .tree-scene{width:min(100%,310px);height:255px}
+ .tree-scene>img:first-of-type{width:168px;height:226px}
+ .tree-present{width:92px!important;height:92px!important;right:4px!important;bottom:6px!important}
+}
