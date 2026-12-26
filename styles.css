@@ -61,3 +61,16 @@ footer{display:flex;justify-content:space-between;gap:12px;margin-top:30px;paddi
  .tree-scene{width:min(100%,320px);height:255px;min-height:255px}
  .tree-scene>img:first-of-type{width:245px;height:240px}
 }
+
+
+/* In-app partner task cards */
+.empty-tasks{padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(110deg,#211b40,#1b1734);color:#c9c0dc;font-size:11px;line-height:1.7}
+.empty-tasks p{color:var(--muted)}
+.app-task-card{align-items:flex-start}
+.app-task-card .task-info{width:100%}
+.task-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.task-actions a,.task-actions button{display:inline-flex;align-items:center;justify-content:center;padding:8px 12px;border:1px solid #9b70df55;border-radius:9px;background:#38265d;color:#e5d5ff;text-decoration:none;font:700 9px Manrope,sans-serif}
+.task-actions button{cursor:pointer}
+.task-actions .task-skip{background:transparent;color:#aaa0c4;border-color:var(--line)}
+.task-actions button:disabled{opacity:.5}
+.app-task-card .task-info p{font-size:10px;line-height:1.6}
