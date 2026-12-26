@@ -25,15 +25,14 @@ function render(){
   $("treeStatus").innerHTML=t?'<i></i> ОТКРЫТО':'<i></i> ДОСТУПНО';
   $("treeTimer").textContent=t?"Следующий подарок через "+clock(t):"Один подарок каждые 24 часа.";
  }else{
-  const r=left(state.rouletteAt),t=left(state.treeAt);
-  $("rouletteButton").disabled=!!r&&!spinning;
-  $("rouletteButton").textContent=spinning?"Бонус начисляется…":r?"Бонус получен":"Получить +1 MS →";
-  $("rouletteStatus").innerHTML=r?'<i></i> ЗАВЕРШЕНО':'<i></i> ДОСТУПНО';
-  $("rouletteTimer").textContent=r?"Следующая попытка через "+clock(r):"Попытка доступна прямо сейчас.";
-  $("treeButton").disabled=!!t;
-  $("treeButton").innerHTML=t?"Подарок открыт ✓":"Открыть подарок →";
-  $("treeStatus").innerHTML=t?'<i></i> ОТКРЫТО':'<i></i> ДОСТУПНО';
-  $("treeTimer").textContent=t?"Следующий подарок через "+clock(t):"Один подарок каждые 24 часа.";
+  $("rouletteButton").disabled=true;
+  $("rouletteButton").textContent="Подключаем сервер…";
+  $("rouletteStatus").innerHTML='<i></i> НЕТ СВЯЗИ';
+  $("rouletteTimer").textContent="Бонус станет доступен после подключения API Wispbyte.";
+  $("treeButton").disabled=true;
+  $("treeButton").textContent="Подключаем сервер…";
+  $("treeStatus").innerHTML='<i></i> НЕТ СВЯЗИ';
+  $("treeTimer").textContent="Подарок станет доступен после подключения API Wispbyte.";
  }
 }
 async function api(path,method="GET"){
