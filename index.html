@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#100d25"><title>MorgenStars — Rewards Club</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script src="config.js?v=2"></script>
 </head>
@@ -27,23 +27,23 @@
 <button class="tab" data-tab="tree"><img src="assets/christmas-tree-winter.png" alt=""><span>Ёлка</span></button>
 </nav>
 <section id="tasks" class="panel active">
-<div class="section-title"><div><span class="eyebrow">01 / ПАРТНЁРСКИЕ СЕТИ</span><h2>Задания для тебя</h2><p>Бот автоматически подберёт доступное задание из подключённых сервисов.</p></div><span class="status"><i></i> ПОДКЛЮЧЕНО</span></div>
-<div class="task-card partner-task-card"><div class="task-icon purple"><img src="assets/task.svg" alt=""></div><div class="task-info"><small>АВТОПОДБОР ЗАДАНИЙ</small><b>MorgenStars Partner Network</b><p>MGRAM → DarkBoost → Flyer → Flowly. Если в одной сети заданий нет, бот проверит следующую.</p></div><div class="task-side"><button id="openPartnerTasks">Получить</button></div></div>
-<div class="note">Проверка выполнения и начисление идут через Telegram-бота. Подтверждённые баллы поступают на твой основной баланс MorgenStars, а не в отдельный демо-счёт.</div>
+<div class="section-title"><div><span class="eyebrow">01 / ПАРТНЁРСКИЕ СЕТИ</span><h2>Задания для тебя</h2><p>Получай задания и проверяй выполнение прямо здесь.</p></div><span class="status"><i></i> ПОДКЛЮЧЕНО</span></div>
+<div id="taskContent" class="task-list"><div class="empty-tasks">Загружаем доступные задания…</div></div>
+<div class="note">MGRAM → DarkBoost → Flyer → Flowly. Проверка выполнения и начисление выполняются через сервер, баланс общий с ботом.</div>
 </section>
 <section id="roulette" class="panel">
 <div class="section-title"><div><span class="eyebrow">02 / БОНУС ДНЯ</span><h2>Ежедневный бонус</h2><p>Небольшой фиксированный бонус раз в сутки.</p></div><span class="status" id="rouletteStatus"><i></i> ДОСТУПНО</span></div>
 <div class="game-card">
 <div class="wheel-area"><div class="wheel-pointer"></div><div class="wheel" id="rouletteWheel"><img class="wheel-sprite" src="assets/target.svg" alt="Мишень ежедневного испытания"><div class="wheel-hub">MS</div></div><div class="wheel-caption">ОДИН БОНУС В 24 ЧАСА</div></div>
-<div class="game-copy"><span class="eyebrow">ЕЖЕДНЕВНАЯ АКТИВНОСТЬ</span><h3 id="rouletteTitle">Испытание дня MorgenStars</h3><p id="rouletteDescription">Нажми кнопку, чтобы запустить короткую анимацию и получить фиксированный бонус +1 MS. Случайных призов нет.</p><button class="main-button" id="rouletteButton">Начать испытание <span>→</span></button><small id="rouletteTimer" class="timer">Попытка доступна прямо сейчас.</small><div class="result" id="rouletteResult" hidden></div></div>
-</div><p class="fineprint">Демо-режим: фиксированный бонус +1 MS раз в сутки. В реальном приложении начисления должны подтверждаться сервером бота.</p>
+<div class="game-copy"><span class="eyebrow">ЕЖЕДНЕВНАЯ АКТИВНОСТЬ</span><h3 id="rouletteTitle">Испытание дня MorgenStars</h3><p id="rouletteDescription">Запусти анимацию и получи гарантированные +0,2 MS один раз в сутки.</p><button class="main-button" id="rouletteButton">Начать испытание <span>→</span></button><small id="rouletteTimer" class="timer">Попытка доступна прямо сейчас.</small><div class="result" id="rouletteResult" hidden></div></div>
+</div><p class="fineprint">Гарантированный бонус +0,2 MS один раз в 24 часа.</p>
 </section>
 <section id="tree" class="panel">
 <div class="section-title"><div><span class="eyebrow">03 / ЗИМНЯЯ КОЛЛЕКЦИЯ</span><h2>Подарок под ёлкой</h2><p>Возвращайся за праздничным сюрпризом каждый день.</p></div><span class="status" id="treeStatus"><i></i> ДОСТУПНО</span></div>
-<div class="tree-card"><div class="tree-scene"><div class="snow s1"></div><div class="snow s2"></div><img src="assets/christmas-tree-winter.png" alt="Новогодняя ёлка"><img class="tree-present" src="assets/gift.svg" alt="Подарок"></div><div class="tree-copy"><span class="eyebrow">ТВОЙ СЕГОДНЯШНИЙ СЮРПРИЗ</span><h3 id="treeTitle">Время открыть подарок</h3><p id="treeDesc">Забери фиксированный бонус Morgen Points. Подарок доступен один раз в сутки.</p><button class="main-button" id="treeButton">Открыть подарок <span>→</span></button><small id="treeTimer" class="timer">Один подарок каждые 24 часа.</small></div></div>
+<div class="tree-card"><div class="tree-scene"><div class="snow s1"></div><div class="snow s2"></div><img src="assets/christmas-tree-winter.png" alt="Новогодняя ёлка"><img class="tree-present" src="assets/gift.svg" alt="Подарок"></div><div class="tree-copy"><span class="eyebrow">ТВОЙ СЕГОДНЯШНИЙ СЮРПРИЗ</span><h3 id="treeTitle">Время открыть подарок</h3><p id="treeDesc">Внутри подарка гарантированные +0,2 MS. Доступен один раз в сутки.</p><button class="main-button" id="treeButton">Открыть подарок <span>→</span></button><small id="treeTimer" class="timer">Один подарок каждые 24 часа.</small></div></div>
 </section>
-<footer><span>© 2026 MORGENSTARS</span><span>REWARDS CLUB · DEMO</span></footer>
+<footer><span>© 2026 MORGENSTARS</span><span>REWARDS CLUB</span></footer>
 </main>
 <div class="toast" id="toast" role="status"></div>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=15"></script>
 </body></html>
