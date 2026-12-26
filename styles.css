@@ -36,3 +36,13 @@ footer{display:flex;justify-content:space-between;gap:12px;margin-top:30px;paddi
 .tab[data-tab="roulette"] img{filter:none!important;opacity:1}
 .welcome-art .hero-gift{width:88px!important;height:88px!important;left:2px!important;bottom:2px!important;right:auto!important;filter:drop-shadow(0 6px 9px #0009)}
 .tree-scene .tree-present{width:88px!important;height:88px!important;right:4px!important;bottom:4px!important;filter:drop-shadow(0 6px 9px #0009)}
+
+/* Winter sprite sizing */
+.welcome-art .hero-tree{width:142px!important;height:166px!important;object-fit:contain!important}
+.tree-scene>img:first-of-type{width:218px!important;height:250px!important;object-fit:contain!important}
+.tree-scene .tree-present{width:100px!important;height:100px!important;right:8px!important;bottom:5px!important}
+@media(max-width:600px){
+ .welcome-art .hero-tree{width:112px!important;height:136px!important}
+ .tree-scene>img:first-of-type{width:188px!important;height:226px!important}
+ .tree-scene .tree-present{width:88px!important;height:88px!important;right:4px!important;bottom:4px!important}
+}
