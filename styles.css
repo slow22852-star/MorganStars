@@ -40,3 +40,28 @@
 .tree-present{width:64px!important;height:64px!important;right:28px;bottom:18px;filter:drop-shadow(0 7px 8px #0009)}
 .snow{width:5px;height:5px;background:#fff;box-shadow:0 0 9px #d8f1ff}
 @media(max-width:600px){.tabs{gap:6px;padding:6px}.tab{min-height:68px;font-size:9px}.tab small{margin-left:53px;margin-top:-42px}.welcome-art img{width:116px;height:116px}.tree-scene{height:225px}.tree-scene>img:first-of-type{width:170px;height:205px}}
+
+/* Larger, clean ready-made illustrations */
+.brand-logo{background:linear-gradient(145deg,#fff1bf,#d6a53c);box-shadow:0 6px 24px #f4c65c33}
+.brand-logo img{width:29px;height:29px;object-fit:contain;filter:drop-shadow(0 2px 3px #8b5a2255)}
+.coin{background:linear-gradient(145deg,#fff1bd,#d7a43a)}
+.coin img{width:28px;height:28px;object-fit:contain;filter:drop-shadow(0 2px 3px #9b6a2855)}
+.task-icon{background:linear-gradient(145deg,#46366e,#2c2856);border:1px solid #c9aaff2a}
+.task-icon.blue{background:linear-gradient(145deg,#294b75,#243658)}
+.task-icon.gold{background:linear-gradient(145deg,#70552d,#493a2c)}
+.task-icon img{width:27px;height:27px;object-fit:contain;filter:drop-shadow(0 2px 4px #0006)}
+.welcome-art{flex-basis:165px}
+.welcome-art img.hero-tree{width:130px;height:150px;object-fit:contain}
+.welcome-art img.hero-gift{position:absolute;width:58px;height:58px;right:2px;bottom:2px;object-fit:contain;filter:drop-shadow(0 8px 8px #0008)}
+.tree-scene{min-height:250px}
+.tree-scene>img:first-of-type{width:175px;height:215px;object-fit:contain;filter:drop-shadow(0 13px 15px #0009)}
+.tree-present{width:68px!important;height:68px!important;right:23px;bottom:17px;object-fit:contain}
+.tab img{width:28px;height:28px;object-fit:contain}
+@media(max-width:600px){
+ .welcome-art{flex-basis:115px}
+ .welcome-art img.hero-tree{width:105px;height:125px}
+ .welcome-art img.hero-gift{width:45px;height:45px;right:-2px;bottom:1px}
+ .tree-scene{min-height:240px}
+ .tree-scene>img:first-of-type{width:175px;height:215px}
+ .tree-present{width:60px!important;height:60px!important;right:22px;bottom:16px}
+}
