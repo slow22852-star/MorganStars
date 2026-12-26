@@ -90,3 +90,22 @@
  .tree-scene>img:first-of-type{width:168px;height:226px}
  .tree-present{width:92px!important;height:92px!important;right:4px!important;bottom:6px!important}
 }
+
+/* Final sprite sizing overrides */
+.brand-logo img{width:72%;height:72%;object-fit:contain;filter:drop-shadow(0 2px 6px #ffd97866)}
+.coin img{width:28px;height:28px;object-fit:contain}
+.tab[data-tab="tree"] img{filter:none!important;object-fit:contain}
+.tab[data-tab="roulette"] img,.tab[data-tab="tasks"] img{filter:brightness(0) invert(1)!important}
+.welcome-art{overflow:hidden}
+.welcome-art .hero-tree{width:116px!important;height:166px!important;right:13px!important;bottom:0!important;left:auto!important;object-fit:contain!important}
+.welcome-art .hero-gift{position:absolute!important;width:300px!important;height:300px!important;right:-86px!important;bottom:-82px!important;left:auto!important;object-fit:contain!important;z-index:2}
+.tree-scene>img:first-of-type{width:174px!important;height:228px!important;object-fit:contain!important}
+.tree-scene .tree-present{position:absolute!important;width:300px!important;height:300px!important;right:-88px!important;bottom:-88px!important;left:auto!important;object-fit:contain!important;z-index:2}
+@media(max-width:600px){
+ .welcome-art{flex-basis:112px!important;height:128px!important;margin-right:-7px!important}
+ .welcome-art .hero-tree{width:100px!important;height:134px!important;right:0!important}
+ .welcome-art .hero-gift{width:250px!important;height:250px!important;right:-78px!important;bottom:-68px!important}
+ .tree-scene{width:min(100%,290px)!important;height:230px!important}
+ .tree-scene>img:first-of-type{width:164px!important;height:218px!important}
+ .tree-scene .tree-present{width:250px!important;height:250px!important;right:-78px!important;bottom:-70px!important}
+}
