@@ -60,6 +60,12 @@ async function loadServer(){
  try{applyServer(await api("/api/me"));render()}
  catch(e){setStatus("НЕТ СВЯЗИ");$("balance").innerHTML='— <em>MS</em>';toast("Не удалось подключиться: "+e.message)}
 }
+const partnerTasksButton=$("openPartnerTasks");
+if(partnerTasksButton) partnerTasksButton.addEventListener("click",()=>{
+ const url="https://t.me/MorgenSternStarsBot?start=tasks";
+ if(tg?.openTelegramLink) tg.openTelegramLink(url);
+ else window.location.href=url;
+});
 document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".tab,.panel").forEach(x=>x.classList.remove("active"));b.classList.add("active");$(b.dataset.tab).classList.add("active")}));
 function spinFrame(now){
  if(!spinning)return;
