@@ -1,4 +1,4 @@
-# MorganStars
+# MorgenStars
 
 Адаптивный frontend-прототип Telegram Mini App: задания, skill-based рулетка и ежедневный подарок.
 
