@@ -109,3 +109,16 @@
  .tree-scene>img:first-of-type{width:164px!important;height:218px!important}
  .tree-scene .tree-present{width:250px!important;height:250px!important;right:-78px!important;bottom:-70px!important}
 }
+
+
+/* Final holiday artwork sizing */
+.welcome-art{flex-basis:185px;height:170px}
+.welcome-art img.hero-tree{width:180px;height:170px;object-fit:contain;filter:drop-shadow(0 13px 18px #050313aa)}
+.tree-scene{width:270px;height:270px;min-height:270px}
+.tree-scene>img:first-of-type{width:245px;height:245px;object-fit:contain;filter:drop-shadow(0 14px 18px #0009)}
+@media(max-width:600px){
+ .welcome-art{flex-basis:135px;height:145px;margin-right:-10px}
+ .welcome-art img.hero-tree{width:145px;height:140px}
+ .tree-scene{width:min(100%,320px);height:260px;min-height:260px}
+ .tree-scene>img:first-of-type{width:235px;height:235px}
+}
