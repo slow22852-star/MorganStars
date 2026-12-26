@@ -122,3 +122,20 @@
  .tree-scene{width:min(100%,320px);height:260px;min-height:260px}
  .tree-scene>img:first-of-type{width:235px;height:235px}
 }
+
+/* MorgenStars holiday sprite composition */
+.welcome-art{overflow:hidden}
+.welcome-art .hero-tree{position:absolute!important;width:145px!important;height:170px!important;right:10px!important;bottom:-2px!important;left:auto!important;object-fit:contain!important;z-index:1}
+.welcome-art .hero-gift{position:absolute!important;width:500px!important;height:500px!important;right:-220px!important;bottom:-170px!important;left:auto!important;object-fit:contain!important;z-index:2;filter:drop-shadow(0 8px 10px #050313aa)}
+.tree-scene{overflow:hidden}
+.tree-scene>img:first-of-type{width:205px!important;height:248px!important;object-fit:contain!important;z-index:1}
+.tree-scene .tree-present{position:absolute!important;width:500px!important;height:500px!important;right:-150px!important;bottom:-150px!important;left:auto!important;object-fit:contain!important;z-index:2}
+.tab[data-tab="tree"] img{filter:none!important}
+@media(max-width:600px){
+ .welcome-art{flex-basis:125px!important;height:140px!important}
+ .welcome-art .hero-tree{width:112px!important;height:140px!important;right:0!important}
+ .welcome-art .hero-gift{width:420px!important;height:420px!important;right:-190px!important;bottom:-140px!important}
+ .tree-scene{width:min(100%,320px)!important;height:250px!important}
+ .tree-scene>img:first-of-type{width:195px!important;height:235px!important}
+ .tree-scene .tree-present{width:420px!important;height:420px!important;right:-125px!important;bottom:-125px!important}
+}
