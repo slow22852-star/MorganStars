@@ -27,12 +27,9 @@
 <button class="tab" data-tab="tree"><img src="assets/christmas-tree-winter.png" alt=""><span>Ёлка</span></button>
 </nav>
 <section id="tasks" class="panel active">
-<div class="section-title"><div><span class="eyebrow">01 / АКТИВНОСТИ</span><h2>Задания для тебя</h2><p>Выполняй простые действия и пополняй баланс.</p></div><span class="status"><i></i> ДЕМО</span></div>
-<div class="task-list">
-<article class="task-card"><div class="task-icon purple"><img src="assets/task.svg" alt=""></div><div class="task-info"><small>ПОДПИСКА</small><b>Подпишись на канал</b><p>Новости и полезные обновления проекта.</p></div><div class="task-side"><b>+20 <small>MS</small></b><button data-task="channel">Открыть</button></div></article>
-<article class="task-card"><div class="task-icon blue"><img src="assets/link.svg" alt=""></div><div class="task-info"><small>АКТИВНОСТЬ</small><b>Посети партнёрский проект</b><p>Познакомься с нашим партнёром.</p></div><div class="task-side"><b>+15 <small>MS</small></b><button data-task="visit">Открыть</button></div></article>
-<article class="task-card"><div class="task-icon gold"><img src="assets/calendar.svg" alt=""></div><div class="task-info"><small>ЕЖЕДНЕВНОЕ</small><b>Загляни в MorgenStars</b><p>Ежедневный визит в приложение.</p></div><div class="task-side"><b>+5 <small>MS</small></b><button data-task="checkin">Забрать</button></div></article>
-</div><div class="note">Сейчас отображаются демонстрационные задания. Реальные предложения появятся после подключения API и Telegram-бота.</div>
+<div class="section-title"><div><span class="eyebrow">01 / ПАРТНЁРСКИЕ СЕТИ</span><h2>Задания для тебя</h2><p>Бот автоматически подберёт доступное задание из подключённых сервисов.</p></div><span class="status"><i></i> ПОДКЛЮЧЕНО</span></div>
+<div class="task-card partner-task-card"><div class="task-icon purple"><img src="assets/task.svg" alt=""></div><div class="task-info"><small>АВТОПОДБОР ЗАДАНИЙ</small><b>MorgenStars Partner Network</b><p>MGRAM → DarkBoost → Flyer → Flowly. Если в одной сети заданий нет, бот проверит следующую.</p></div><div class="task-side"><button id="openPartnerTasks">Получить</button></div></div>
+<div class="note">Проверка выполнения и начисление идут через Telegram-бота. Подтверждённые баллы поступают на твой основной баланс MorgenStars, а не в отдельный демо-счёт.</div>
 </section>
 <section id="roulette" class="panel">
 <div class="section-title"><div><span class="eyebrow">02 / БОНУС ДНЯ</span><h2>Ежедневный бонус</h2><p>Небольшой фиксированный бонус раз в сутки.</p></div><span class="status" id="rouletteStatus"><i></i> ДОСТУПНО</span></div>
